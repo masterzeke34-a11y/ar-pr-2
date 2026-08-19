@@ -1,6 +1,6 @@
-export type Position = [longitude: number, latitude: number];
+export  type Position = [longitude: number, latitude: number];
 
-export interface Zone{
+export interface Zone {
     id: string;
     name: string;
     coordinates: Position[];
